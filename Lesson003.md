@@ -43,29 +43,29 @@ Optional Fields
 * [ ] Создать сцену
 * [ ] Сделать базовый блок
 * [ ] Сделать первую фигуру
-* [ ] Сделать из фигуры [Префаб](UnityUI#Prefabs).
+* [ ] Сделать из фигуры [Префаб](UnityObjects#prefabs).
 * [ ] Нарисовать стакан и готовим сцену
 * [ ] Оживить фигуру
 * [ ] Сделать оставшиеся 6 форм фигур
 ### создаем сцену
 1. Открываем проект TetroMino в [Unity Hub](UnityHub)
-2. У нас в [проекте](UnityUI#Project) уже есть сцена с названием SampleScene, [переименовываем](UnityUI#Rename) сцену в PlayScene и [открываем](UnityUI#Rename).
+2. У нас в [проекте](UnityUI#project) уже есть сцена с названием SampleScene, [переименовываем](UnityUI#rename) сцену в PlayScene и [открываем](UnityUI#rename).
     
     ![Сцена SampleScene](https://i.imgur.com/hzVcYXb.png)
     ![Сцена PlayScene](https://i.imgur.com/Pp5vPAS.png)
 ### создаем базовый блок
-1. Создаем [спрайт](UnityObjects#Sprite) в [сцене](UnityUI#Hierarchy) [размером](UnityUI#Scale) 0.95,0.95,0,95 по [координатам](UnityUI#Position) 0,0,0, [называем](UnityUI#Object-name) «Block (1)».
+1. Создаем [спрайт](UnityObjects#sprite) в [сцене](UnityUI#hierarchy) [размером](UnityUI#scale) 0.95,0.95,0,95 по [координатам](UnityUI#position) 0,0,0, [называем](UnityUI#object-name) «Block (1)».
     
     ![Создаем спрайт](https://i.imgur.com/9beCEcE.png)
     ![Параметры](https://i.imgur.com/ho42fEW.png)
-2. Создаем [папку](UnityObjects#Folder) Textures в [проекте](UnityUI#Project).
+2. Создаем [папку](UnityObjects#folder) Textures в [проекте](UnityUI#project).
     
     ![Создаем папку](https://i.imgur.com/tiyjMiV.png)
-3. Создаем [текстуру](UnityObjects#SpriteTexture) Square в [проекте](UnityUI#Project) и [назначаем](UnityUI#Drag-and-drop) ее на ранее созданный «Block (1)».
+3. Создаем [текстуру](UnityObjects#builtin-assets) Square в [проекте](UnityUI#project) и [назначаем](UnityUI#drag-and-drop) ее на ранее созданный «Block (1)».
     
     ![Создаем текстуру](https://i.imgur.com/zrToduQ.png)
     ![Бросаем на объект](https://i.imgur.com/DFmubra.png)
-4. [Сохраняем сцену](UnityUI#Save) Ctrl + S.
+4. [Сохраняем сцену](UnityUI#save) Ctrl + S.
     
     ![Создаем текстуру](https://i.imgur.com/LiVBO9c.png)
 
@@ -80,7 +80,7 @@ Optional Fields
 
 ### рисуем фигуру
 
-1. [Выделяем](UnityUI#Select) «Block (1)».
+1. [Выделяем](UnityUI#select) «Block (1)».
     
     ![Выделяем блок](https://i.imgur.com/544bERk.png)
 2. Нажимаем W.
@@ -96,14 +96,14 @@ Optional Fields
 > Мы нарисовали фигуру MinoT одну их фигур Тетромино: эта фигура представляет перевернутую T. Расставив блоки по позициям 0,0,0; -1,0,0; 1,0,0; 0,1,0 мы учли, что фигура будет вращаться вокруг блока с координатами 0,0,0.
 
 ### создаем из фигуры шаблон
-Про шаблоны или [Префаб](UnityUI#Prefabs).
+Про шаблоны или [Префаб](UnityObjects#prefabs).
 
-1. Создаем [пустой объект](UnityObjects#Empty) в [сцене](UnityUI#Hierarchy) по [координатам](UnityUI#Position) 0,0,0, [называем](UnityUI#Object-name) «MinoT».
+1. Создаем [пустой объект](UnityObjects#empty) в [сцене](UnityUI#hierarchy) по [координатам](UnityUI#position) 0,0,0, [называем](UnityUI#object-name) «MinoT».
     
     ![Создаем пустой объект](https://i.imgur.com/MaMuDSB.png)
     
     ![Результат](https://i.imgur.com/SlC0JUH.png) 
-2. [Выделяем](UnityUI#Select) все 4 блока и [вкидываем](UnityUI#Drag-and-drop) их внутрь MinoT.
+2. [Выделяем](UnityUI#select) все 4 блока и [вкидываем](UnityUI#drag-and-drop) их внутрь MinoT.
     
     ![Выделяем блоки](https://i.imgur.com/GrSF7hp.png)
     ![Добавляем к MinoT](https://i.imgur.com/NnV6KWp.png)
@@ -111,29 +111,29 @@ Optional Fields
 3. Пока у нас выделены все четыре блока, зададим им какой-то цвет, отличный от белого. Например, зеленый. Нужно в [компоненте](UnityUI#component) Sprite Renderer, в поле Color поменять цвет на любой понравившейся.
     
     ![Sprite Renderer поле Color](https://i.imgur.com/cskNdQy.png)
-2. Создаем [папку](UnityObjects#Folder) Prefabs в [проекте](UnityUI#Project).
+2. Создаем [папку](UnityObjects#folder) Prefabs в [проекте](UnityUI#project).
     
     ![Создаем папку](https://i.imgur.com/0OP0SSi.png)
-3. [Переносим](UnityUI#Drag-and-drop) из [сцены](UnityUI#Hierarchy) объект MinoT в папку Prefabs.
+3. [Переносим](UnityUI#drag-and-drop) из [сцены](UnityUI#hierarchy) объект MinoT в папку Prefabs.
     
     ![Создаем папку](https://i.imgur.com/o3VvmjU.png)
-4. [Удаляем](UnityUI#Delete) из [сцены](UnityUI#Hierarchy) [префаб](UnityUI#Prefabs) MinoT, он нам тут больше не нужен, мы будем его генерировать программно.
+4. [Удаляем](UnityUI#delete) из [сцены](UnityUI#hierarchy) [префаб](UnityObjects#prefabs) MinoT, он нам тут больше не нужен, мы будем его генерировать программно.
     
     ![Создаем папку](https://i.imgur.com/PDHX24y.png)
-5. [Сохраняем сцену](UnityUI#Save) Ctrl + S.
+5. [Сохраняем сцену](UnityUI#save) Ctrl + S.
 > Пояснение к сделанному
 
 > В тетрисе и тетромино всего 7 фигур: MinoI, MinoL, MinoJ, MinoO, MinoS, MinoZ и MinoT (соответственно для каждого варианта легко угадывается расположение блоков). Мы начали с одной из фигур и создали префаб (остальные шаблоны мы сделаем ближе к концу урока). Теперь можно создать любое количество одинаковых фигур, просто программно добавляя префаб на сцену.
 
 ### рисуем стакан и готовим сцену
-1. Создаем [спрайт](UnityObjects#Sprite) в [сцене](UnityUI#Hierarchy) [размером](UnityUI#Scale) 10,20,1 по [координатам](UnityUI#Position) 4.5,9.5,0, [называем](UnityUI#Object-name) «MinoPot». 
-2. [Назначаем](UnityUI#Drag-and-drop) ранее созданную текстуру Square  на «MinoPot». Меняем цвет на светло желтый. A Order in Layer ставим -1.
+1. Создаем [спрайт](UnityObjects#sprite) в [сцене](UnityUI#hierarchy) [размером](UnityUI#scale) 10,20,1 по [координатам](UnityUI#position) 4.5,9.5,0, [называем](UnityUI#object-name) «MinoPot». 
+2. [Назначаем](UnityUI#drag-and-drop) ранее созданную текстуру Square  на «MinoPot». Меняем цвет на светло желтый. A Order in Layer ставим -1.
     
     ![Создаем MinoPot](https://i.imgur.com/esvTsyT.png)
-3. [Выделяем](UnityUI#Select) камеру Main Camera. [Двигаем](UnityUI#Position) на 4.5,9.5,-10, в [компоненте](UnityUI#component) Camera параметр Size ставим 11. 
+3. [Выделяем](UnityUI#select) камеру Main Camera. [Двигаем](UnityUI#position) на 4.5,9.5,-10, в [компоненте](UnityUI#component) Camera параметр Size ставим 11. 
     
     ![Камера](https://i.imgur.com/1yyRqfS.png)
-4. [Сохраняем сцену](UnityUI#Save) Ctrl + S.
+4. [Сохраняем сцену](UnityUI#save) Ctrl + S.
 
 > Пояснение к сделанному
 
@@ -141,7 +141,7 @@ Optional Fields
 
 > Не забываем, что стакан должен помещаться в камеру: правим камеру так, чтобы все помещалось.
 ### оживляем первую фигуру
-1. Создаем [папку](UnityObjects#Folder) Scripts в [проекте](UnityUI#Project).
+1. Создаем [папку](UnityObjects#folder) Scripts в [проекте](UnityUI#project).
     
     ![Создаем папку](https://i.imgur.com/fbKBNUH.png)
 2. Копируем в нее [скрипт](Terms#script) MoveTetromino.cs из <https://pastebin.com/nscD1enV>: чтобы это сделать, на странице нажимаем правую кнопку мышки на кнопке download, выбираем папку Scripts. При сохранении файла можно исправить регистр букв, чтобы выглядело красиво MoveTetromino.cs, но можно оставить movetetromino.cs.
@@ -150,10 +150,10 @@ Optional Fields
 3. Аналогично копируем скрипт SpawnTetromino.cs из <https://pastebin.com/Yitpqt95>.
     
     ![Скрипты в папке со скриптами](https://i.imgur.com/1L1lpim.png)
-4. [Добавляем накидыванием](UnityUI#Drag-and-drop) скрипт MoveTetromino.cs на префаб MinoT. Чтобы проверить, что все получилось, [выделяем](UnityUI#Select) MinoT в [проекте](UnityUI#Project). Должен появится [компонент](UnityUI#component) Move Tetromino (Script).
+4. [Добавляем накидыванием](UnityUI#drag-and-drop) скрипт MoveTetromino.cs на префаб MinoT. Чтобы проверить, что все получилось, [выделяем](UnityUI#select) MinoT в [проекте](UnityUI#project). Должен появится [компонент](UnityUI#component) Move Tetromino (Script).
     
     ![Компонент Move Tetromino (Script)](https://i.imgur.com/pTnPLwr.png)
-5. Создаем [пустой объект](UnityObjects#Empty) в [сцене](UnityUI#Hierarchy) по [координатам](UnityUI#Position) 4,17,0, [называем](UnityUI#Object-name) «Spawner».
+5. Создаем [пустой объект](UnityObjects#empty) в [сцене](UnityUI#hierarchy) по [координатам](UnityUI#position) 4,17,0, [называем](UnityUI#object-name) «Spawner».
 6. Нажимаем Add Component, начинаем писать Spawn, выбираем Spawn Tetromino.
     
     ![Компонент Spawn Tetromino (Script)](https://i.imgur.com/xEB4B8h.png)
@@ -161,7 +161,7 @@ Optional Fields
 8. В параметр Element 0 вкидываем наш префаб MinoT.
     
     ![Готовый компонент Spawn Tetromino (Script)](https://i.imgur.com/vZfjb4P.png)
-9. [Сохраняем сцену](UnityUI#Save) Ctrl + S.
+9. [Сохраняем сцену](UnityUI#save) Ctrl + S.
 10. Запускаем игру, нажимаем кнопку Play.
     
     ![Готовый компонент Spawn Tetromino (Script)](https://i.imgur.com/1dtH1RK.png)
@@ -190,12 +190,12 @@ Optional Fields
 * [ ] Необходимо нарисовать оригинальный стакан сложной формы
 
 ### рисуем стакан иначе
-1. Объект MinoPot нам будет больше не нужен, удалим его в районе 3-4 шага, а сейчас оставим для ориентира (как координатную систему). Мы помним, что левый нижний угол стакана - начало координат. Слегка расширим MinoPot до 21х21, [подвинем его](UnityUI#Position) на координаты 10,10,0 и подвинем камеру. Делаем это по аналогии с базовой частью урока. И еще, нужно поправить в скрипте MoveTetromino две переменные width и height на 21, а также исправить [положение](UnityUI#Position) объекта SpawnTetromino на 10,18,0.
+1. Объект MinoPot нам будет больше не нужен, удалим его в районе 3-4 шага, а сейчас оставим для ориентира (как координатную систему). Мы помним, что левый нижний угол стакана - начало координат. Слегка расширим MinoPot до 21х21, [подвинем его](UnityUI#position) на координаты 10,10,0 и подвинем камеру. Делаем это по аналогии с базовой частью урока. И еще, нужно поправить в скрипте MoveTetromino две переменные width и height на 21, а также исправить [положение](UnityUI#position) объекта SpawnTetromino на 10,18,0.
 2. Делаем Задний блок. Этот блок будет просто рисунком или фоном, поверх него спокойно может двигаться фигура. Думаю, задний блок у меня будет ромбиком размером 0,3х0,3.
-    - Создаем [спрайт](UnityObjects#Sprite) в [сцене](UnityUI#Hierarchy) [размером](UnityUI#Scale) 0.3,0.3,0,3 по [координатам](UnityUI#Position) 0,0,0, [называем](UnityUI#Object-name) «Back Tile (1)». Order in Layer выставляем -1.
-    - Создаем [текстуру](UnityObjects#SpriteTexture) Diamond и [назначаем](UnityUI#Drag-and-drop) ее на ранее созданный «Back Tile (1)».
+    - Создаем [спрайт](UnityObjects#sprite) в [сцене](UnityUI#hierarchy) [размером](UnityUI#scale) 0.3,0.3,0,3 по [координатам](UnityUI#position) 0,0,0, [называем](UnityUI#object-name) «Back Tile (1)». Order in Layer выставляем -1.
+    - Создаем [текстуру](UnityObjects#builtin-assets) Diamond и [назначаем](UnityUI#drag-and-drop) ее на ранее созданный «Back Tile (1)».
     - Полученным объектом полностью заполняем весь стакан кроме левой и правой стенки и донышка т.к. там всегда будет стена. Т.е. первый блок у нас появляется по координатам 1,1,0, а последний по координатам 19,20,0. Чтобы копировать быстро начинаем с блока 1,1,0. Переключаемся в режим перемещения кнопкой «W». Дальше нажимаем Ctrl + D и не отпуская Ctrl двигаем объект на новую позицию. Когда будет заполнен весь ряд, то нужно выделить весь ряд. Опять нажимаем Ctrl + D и не отпуская Ctrl двигаем весь ряд на новую позицию. Посмотрите видео, как это выглядит со стороны: <https://streamable.com/1z1wr>
-    - Создаем [пустой объект](UnityObjects#Empty) по [координатам](UnityUI#Position) 0,0,0, называем «Back Tiles», [выделяем](UnityUI#Position) все ранее созданные «Back Tile (1)» - «Back Tile (380)» и [переносим](UnityUI#Drag-and-drop) их внутрь объекта «Back Tiles». Это своеобразная группировка. В следующих уроках вы уберем эту сборку в [Префабы](UnityUI#Prefabs).
+    - Создаем [пустой объект](UnityObjects#empty) по [координатам](UnityUI#position) 0,0,0, называем «Back Tiles», [выделяем](UnityUI#position) все ранее созданные «Back Tile (1)» - «Back Tile (380)» и [переносим](UnityUI#drag-and-drop) их внутрь объекта «Back Tiles». Это своеобразная группировка. В следующих уроках вы уберем эту сборку в [Префабы](UnityObjects#prefabs).
 3. Аналогично создаем стакан (сложную форму стакана оставим чуть на попозже в уроке, пока делаем стены в один блок), только блок называем «Wall Tile (1)», текстуру используем как у блоков фигур, а общий объект называем «Level 01». Да, у блоков «Wall Tile (...)» Order in Layer оставляем равным 0. Ну и удаляем или скрываем MinoPot.
     
     ![Результат со стенами](https://i.imgur.com/XQ8XdW8.png)
