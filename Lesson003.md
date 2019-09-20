@@ -48,7 +48,7 @@ Optional Fields
 * [ ] Оживить фигуру
 * [ ] Сделать оставшиеся 6 форм фигур
 ### создаем сцену
-1. Открываем проект TetroMino в [Unity Hub](UnityHub)
+1. Открываем проект MyFirstGame в [Unity Hub](UnityHub)
 2. У нас в [проекте](UnityUI#project) уже есть сцена с названием SampleScene, [переименовываем](UnityUI#rename) сцену в PlayScene и [открываем](UnityUI#rename).
     
     ![Сцена SampleScene](https://i.imgur.com/hzVcYXb.png)
