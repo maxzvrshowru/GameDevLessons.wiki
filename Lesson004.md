@@ -163,7 +163,7 @@
     ```
 3. Почти все готово. Вот итоговый вид класса. В нем в функции Update добавлены все необходимые мелочи, разберитесь с ними самостоятельно!
     ```csharp
-        using System;
+    using System;
     using System.Collections;
     using System.Collections.Generic;
     using UnityEngine;
@@ -391,7 +391,7 @@
 4. Да, но у нас есть еще один класс!!! Который висит на яблоке. Его нужно повесить на яблоко! Благо он простой, и вы самостоятельно с ним разберетесь!
 
     ```csharp
-        using System.Collections;
+    using System.Collections;
     using System.Collections.Generic;
     using UnityEngine;
 
